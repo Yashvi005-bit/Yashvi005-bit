@@ -21,6 +21,8 @@ My focus is on developing AI-powered systems using LLMs, RAG pipelines, AI agent
 
 - Building applications using RAG, LangChain & LangGraph
 
+- Building automated workflows and AI-powered integrations using n8n
+
 - Developing AI backends with Python & FastAPI
 
 - Working with vector databases, embeddings, retrieval pipelines, and LLM integration
@@ -64,6 +66,7 @@ Leetcode Profile : https://leetcode.com/u/Yashvi_Shrest/
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-VectorDB-5A67D8?style=for-the-badge)
